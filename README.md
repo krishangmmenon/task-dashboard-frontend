@@ -29,4 +29,4 @@ Frontend for a full-stack task dashboard application.
 Backend must be running on http://localhost:5000
 
 ## Related Repository
-Backend: https://github.com/your-username/task-dashboard-backend
+Backend: https://github.com/krishangmmenon/task-dashboard-backend
